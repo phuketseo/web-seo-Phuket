@@ -28,6 +28,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/phuketseo`, priority: 0.95, changeFrequency: "monthly", lastModified: now },
     { url: `${baseUrl}/local-seo-package`, priority: 0.9, changeFrequency: "monthly", lastModified: now },
     { url: `${baseUrl}/blog`, priority: 0.85, changeFrequency: "weekly", lastModified: now },
+    { url: `${baseUrl}/quotation`, priority: 0.9, changeFrequency: "monthly", lastModified: now },
     ...staticPaths(
       baseUrl,
       ["/about", "/pricing", "/case-studies", "/privacy-policy", "/terms"],
